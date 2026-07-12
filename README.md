@@ -63,6 +63,7 @@ npm run preview
 | `npm run dev`          | Start the Vite development server        |
 | `npm run build`        | Generate the optimized production bundle |
 | `npm run preview`      | Serve the production bundle locally      |
+| `npm run deploy`       | Build and publish the site to Pages      |
 | `npm run lint`         | Run ESLint with zero warnings allowed    |
 | `npm run format`       | Format the project with Prettier         |
 | `npm run format:check` | Verify formatting without changing files |
@@ -86,7 +87,7 @@ npm run preview
 
 The category list is driven by the challenge data rather than repeated markup. A small category map connects every record to its visual theme and imported SVG, keeping the content layer separate from presentation. Tailwind's theme extension stores the supplied color palette and card shadow as reusable design tokens.
 
-The Vite base path and imported assets make the same production bundle work under the repository subdirectory used by GitHub Pages. No CI workflow or generated build output is committed; Pages publishes the project from the `main` branch using GitHub's native build flow.
+The Vite base path and imported assets make the production bundle work under the repository subdirectory used by GitHub Pages. No CI workflow or generated build output is committed to `main`; the deploy command publishes `dist` to the dedicated `gh-pages` branch.
 
 ## Quality checks
 
