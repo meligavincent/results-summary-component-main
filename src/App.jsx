@@ -1,10 +1,14 @@
 import results from "../data.json";
+import memoryIcon from "../assets/images/icon-memory.svg";
+import reactionIcon from "../assets/images/icon-reaction.svg";
+import verbalIcon from "../assets/images/icon-verbal.svg";
+import visualIcon from "../assets/images/icon-visual.svg";
 
 const iconByCategory = {
-  Reaction: "/assets/images/icon-reaction.svg",
-  Memory: "/assets/images/icon-memory.svg",
-  Verbal: "/assets/images/icon-verbal.svg",
-  Visual: "/assets/images/icon-visual.svg",
+  Reaction: reactionIcon,
+  Memory: memoryIcon,
+  Verbal: verbalIcon,
+  Visual: visualIcon,
 };
 
 const themeByCategory = {
