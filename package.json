@@ -2,6 +2,7 @@
   "name": "results-summary-component",
   "private": true,
   "version": "1.0.0",
+  "homepage": "https://meligavincent.github.io/results-summary-component-main/",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +11,8 @@
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "deploy": "npm run build && gh-pages -d dist"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.3.4",
